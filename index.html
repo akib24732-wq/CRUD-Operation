@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrimonial Biodata Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Matrimonial Biodata Management System</h1>
+            <nav>
+                <a href="index.html" class="nav-link active">Dashboard</a>
+                <a href="create.html" class="nav-link">Create Biodata</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="search-section">
+                <h2>Search & Manage Biodata</h2>
+                <div class="search-box">
+                    <input type="number" id="searchInput" placeholder="Enter Biodata ID to search...">
+                    <button id="searchBtn" class="btn btn-primary">Search</button>
+                    <button id="clearBtn" class="btn btn-secondary" onclick="location.reload()">Clear</button>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <div id="bioDataContainer" class="bio-data-container">
+                    <p>Loading biodata...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Matrimonial Biodata Management System. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/read.js"></script>
+    <script src="js/delete.js"></script>
+</body>
+</html>

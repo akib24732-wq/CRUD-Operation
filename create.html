@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Biodata - Matrimonial System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Matrimonial Biodata Management System</h1>
+            <nav>
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="create.html" class="nav-link active">Create Biodata</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="form-section">
+                <h2>Create New Biodata</h2>
+                <form id="createForm" class="biodata-form">
+                    
+                    <!-- Personal Information -->
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first_name">First Name *</label>
+                                <input type="text" id="first_name" name="first_name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="last_name">Last Name *</label>
+                                <input type="text" id="last_name" name="last_name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="gender">Gender *</label>
+                                <select id="gender" name="gender" required>
+                                    <option value="">Select Gender</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="date_of_birth">Date of Birth *</label>
+                                <input type="date" id="date_of_birth" name="date_of_birth" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="height">Height</label>
+                                <input type="text" id="height" name="height" placeholder="e.g., 5'8\"">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Religious Information -->
+                    <fieldset>
+                        <legend>Religious Information</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="religion">Religion</label>
+                                <input type="text" id="religion" name="religion" placeholder="e.g., Hindu, Muslim, Christian">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Professional Information -->
+                    <fieldset>
+                        <legend>Professional Information</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="occupation">Occupation</label>
+                                <input type="text" id="occupation" name="occupation" placeholder="e.g., Engineer, Doctor, Teacher">
+                            </div>
+                            <div class="form-group">
+                                <label for="education">Education</label>
+                                <input type="text" id="education" name="education" placeholder="e.g., B.Tech, MBA, M.D.">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="income">Annual Income</label>
+                            <input type="text" id="income" name="income" placeholder="e.g., 5-10 Lakhs">
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Family Information</legend>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="father_name">Father's Name</label>
+                                <input type="text" id="father_name" name="father_name">
+                            </div>
+                            <div class="form-group">
+                                <label for="mother_name">Mother's Name</label>
+                                <input type="text" id="mother_name" name="mother_name">
+                            </div>
+                        </div>
+                    </fieldset>
+
+             
+                    <fieldset>
+                        <legend>Address Information</legend>
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <textarea id="address" name="address" rows="3"></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="country">Country</label>
+                                <input type="text" id="country" name="country" value="Bangladesh">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </fieldset>
+
+                  
+                    <fieldset>
+                        <legend>Personal Preferences</legend>
+                        <div class="form-group">
+                            <label for="about_self">About Yourself</label>
+                            <textarea id="about_self" name="about_self" rows="4" placeholder="Tell us about yourself..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="hobbies">Hobbies & Interests</label>
+                            <input type="text" id="hobbies" name="hobbies" placeholder="e.g., Reading, Sports, Music">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="looking_for">Looking For</label>
+                            <textarea id="looking_for" name="looking_for" rows="4" placeholder="Describe your ideal partner..."></textarea>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button type="submit" id="submitBtn" class="btn btn-success">Create Biodata</button>
+                        <button type="reset" class="btn btn-secondary">Clear</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Matrimonial Biodata Management System. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/create.js"></script>
+</body>
+</html>
